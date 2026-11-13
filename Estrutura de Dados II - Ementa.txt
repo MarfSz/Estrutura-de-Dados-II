@@ -1,0 +1,53 @@
+2° Semestre - Estrutura de Dados II
+
+Árvores Binárias de pesquisa e ordenação
+
+Armazenamento de dados de forma organizada;
+Usa quando recebe dados e precisa organiza-los em ordem crescente, decrescente ou alfabética;
+Pode funcionar muito bem ou muito mal dependendo de... (iremos aprender com o decorrer das aulas);
+Algoritmo de Huffman - 1952, um método de compressão de dados sem perdas, que reduz o tamanho de arquivos usando códigos de tamanho variável;
+
+David Huffman (dono do algoritmo de Huffman, usado para compressão de dados);
+
+2. Árvores Balanceadas
+
+Podemos manipular as Árvores Binárias utilizando as Árvores Balanceadas;
+
+AVL;
+Red-Black;
+
+Exercício de desempenho para comparar tempo e eficiência;
+
+3. Grafos
+
+Criado por Leonhard Euler;
+A princípio foi usado na matemática e depois adaptado à algoritmos para serem usados em dispositivos móveis;
+Algoritmo de Dijkstra - 1959, serve para encontrar o caminho mais curto de um ponto inicial e outros pontos em um grafo;
+LLM (Large Language Model) usado em IAs: gera um token transformando palavras em números.
+Ele cria um número para cada palavra e depois usa para correlacionar;
+
+Exemplo de LLM:
+
+Sorvete de Creme
+
+Sorvete = 1
+de = 2
+Creme= 3
+
+Ou seja, Sorvete de Creme = 1 - 2 - 3
+
+Agora, Estrutura de Dados
+
+Estrutura = 4
+de = 2
+Dados = 5
+
+Logo, Estrutura de Dados = 4 - 2 - 5
+
+Podemos observar que ele reutiliza o "2", pois o "de" já tem essa numeração específica. Ele utiliza isso para ver quais são as palavras com mais frequência após uma certa palavra, como a barra de pesquisa do Google, que sugere várias pesquisas após a digitação de uma ou mais palavras;
+
+
+Mapas/Gps (Waze, Maps(Apple), Google Maps);
+Edsger Dijkstra (dono do algoritmo mais rápido para encontrar o caminho mais curto de um ponto ao outro);
+
+4. Introdução em Análise de Algoritmos

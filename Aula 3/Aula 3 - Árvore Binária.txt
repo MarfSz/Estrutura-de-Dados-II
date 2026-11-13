@@ -1,0 +1,13 @@
+Aula 3 - Árvore Binária
+
+ - Codando para entender
+
+Criamos 3 classes: BTree, Node e Main;
+
+Na Main, criamos um objeto da classe Btree, onde o endereço vai ser alocado na Heap (Memória variável).
+
+Após isso adicionamos os valores. Se for o primeiro, pegamos como a raiz e os próximos serão adicionados à direita ou à esquerda, conferindo se é maior ou menor que a raiz.
+
+Para ambos valores serão criados variáveis do nó à direita e à esquerda, onde seus endereços que estão no Heap serão usados para alocar o próximo valor.
+
+Enquanto não eles não tem valores alocados em seus endereços, eles são nulos(null).

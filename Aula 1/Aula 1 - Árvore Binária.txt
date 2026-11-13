@@ -1,0 +1,44 @@
+Aula 1 - Árvore Binária
+
+ - Árvores Binárias
+
+É uma estrutura de Dados, hierárquica onde cada nó possui no máximo dois filhos, chamados de filho esquerdo e filho direito. Ela é formada por uma raiz inicial, nós intermediários e folhas (ou nós terminais), permitindo buscas e organização eficiente de informações;
+
+Normalmente são não lineares;
+
+Topo = raiz
+Intermediários = nós que possuem filhos
+Extremidade = folhas/nós terminais (nós que não possuem filhos)
+Nós pais, filhos e tios
+Nós pais = ligados diretamente acima de um nó
+Nós filhos = ligados diretamente abaixo de um nó
+Nós ascendentes/descendentes
+
+Os nós possuem níveis, que definem quantos nós devem ser visitados para chegar em um determinado nó, ou seja, para chegar em um 5° nó, seria necessário visitar 5 nós, logo, seriam 5 níveis;
+
+A árvore possui altura, que é definida por o número máximo de níveis;
+
+Árvore = Altura (Nível máximo);
+Nós = Níveis (Nível em que um nó está);
+
+Ou seja, eu posso chegar no 5° nível de um nó, de uma árvore que tem 7 de altura;
+
+Porque é "árvore binária"?
+
+Porque o número máximo de filhos é igual a 2 (Árvore de Grau 2);
+
+A lista encadeada é como se fosse uma árvore "mono", pois é como se tivesse nós com no máximo um filho (uma Árvore de Grau 1);
+
+O grau de uma árvore é definido por a quantidade máxima de filhos que os nós podem ter;
+
+Não podemos ter certeza do grau de uma árvore a menos que esteja explícito/descrito a quantidade máxima de filhos que um nó pode ter;
+
+O grau de um nó é definido a quantidade de filhos que ele tem;
+
+Grau de uma árvore = fixo, não pode mudar;
+
+Grau de um nó = estático, muda conforme os filhos são adicionados, porém, ele segue o grau da árvore, sendo limitado;
+
+Se estiver vazio, a inserção vai na raiz/nó inicial, após isso, o valor menor fica à esquerda e o maior à direita (válido para a árvore binária);
+
+Caso a árvore seja de Grau 3, cada nó "guarda" dois valores (v1 e v2), pois os valores que forem menor que v1, vai à esquerda, maior que v2 à direita e os que estiverem entre v1 e v2 é inserido no meio;

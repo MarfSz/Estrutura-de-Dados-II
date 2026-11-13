@@ -1,0 +1,93 @@
+Aula 2 - Árvore Binária
+
+ - Árvores Binárias
+
+Veja os valores abaixo e veja como serão armazenados em uma árvore binária:
+
+    29 - 27 - 30 - 27 - 01 - 02 - 14 - 22
+
+Considere que os valores iguais serão armazenados à direita:
+
+                      29
+                     /  \
+                   27    30
+                  / \    / \
+                 01 27
+                / \
+                  02
+                  / \
+                    14
+                    / \
+                      22
+                      / \
+
+Agora, considere que os valores iguais serão armazenados à esquerda:
+
+                      29
+                     /  \
+                   27    30
+                  / \    / \
+                 27
+                / \
+               01
+              / \
+                02
+                / \
+                  14
+                  / \
+                    22
+                    / \
+
+E por último, considere que os valores iguais não serão armazenados:
+
+                      29
+                     /  \
+                   27    30
+                  / \    / \
+                 01
+                / \
+                  02
+                  / \
+                    14
+                    / \
+                      22
+                      / \
+
+Toda árvore têm sub-árvores e todo nó é raiz de uma sub-árvore.
+
+Podemos utilizar a recursividade para ir de sub-árvore em sub-árvore e enfim chegar até um nó terminal, por exemplo, pedindo uma soma da árvore.
+
+Oque define as três sequências é o momento em que eu trabalho a raiz
+
+Pré-ordem: Começamos a trabalhar pela raiz, após a raiz, a sub-árvore esquerda até não ter mais nós à esquerda, assim, subimos trabalhamos os nós à direita mas dando preferência aos nós da esquerda.
+
+2. Pós-ordem: Começamos com as sub-árvores da esquerda, subimos pegando o nó direito e esquerdo primeiro, depois pegamos as raízes das sub-árvores, assim, indo para as sub-
+árvores direitas(seguindo a regra da esquerda), e por por final, que estiver acabado pegamos a raiz da árvore toda.
+
+3. Central ou In-ordem: Começamos também pelas sub-árvores esquerdas, mas imprimimos a folha da esquerda primeiro, depois a raiz da sub-árvore dessa folha e por fim a folha da direita, repetindo isso para todos.
+
+   Caso eu peça pra imprimir os valores da seguinte árvore:
+
+                        50
+                     /      \
+                  25          75
+                /  \          /  \
+              15   30        65   90
+             / \   / \      / \   / \
+            10 20 25 40    60    85 110
+            /\ /\ /\ /\    /\    /\  /\
+
+                                                    FD   SD   FE   FD                              SD   FE   FD
+Em Pré-ordem: 50(raiz)    -    25 - 15 - 10    -    20 - 30 - 25 - 40    -    75 - 65 - 60    -    90 - 85 - 110
+                               \__________/                                   \__________/
+	                     raizes das sub-esq                            raizes das sub-dir
+
+              FE   FD   R          FE   FD   R                     FE   FD   R          FE   FD    R
+Em Pós-ordem: 10 - 20 - 15    -    25 - 40 - 30    -    25    -    60 -    - 65    -    85 - 110 - 90    -    75     -     50(raiz)
+              \__________/         \__________/         \/         \__________/         \___________/         \/
+	       sub-esq(E)           sub-dir(E)    raiz da sub-esq   sub-esq(D)            sub-dir(D)    raiz da sub-dir
+
+                     FE   R    FD                    FE   R    FD                          FE   R    FD                    FE   R    FD
+Central ou In-Ordem: 10 - 15 - 20    -    25    -    25 - 30 - 40    -    50(raiz)    -    60 - 65 -       -    75    -    85 - 90 - 110
+                     \__________/         \/         \__________/                          \___________/        \/         \___________/
+                      sub-esq(E)    raiz da sub-esq   sub-dir(E)                             sub-esq(D)   raiz da sub-dir    sub-dir(D)
